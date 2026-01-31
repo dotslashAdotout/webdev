@@ -16,6 +16,14 @@ header{
     padding: 14px;
     gap: 14px;
 }
+.text-link{
+    color: inherit;
+    text-decoration: none;
+}
+.text-link:hover{
+    text-decoration: underline;
+}
+tex
 .image-button{
     border: none;
     background: transparent;
