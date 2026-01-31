@@ -23,7 +23,20 @@ header{
 .text-link:hover{
     text-decoration: underline;
 }
-tex
+.text-icon{
+    font-size: 1rem;
+    color: inherit;
+    text-decoration: none;
+    border-radius: 100%;
+    aspect-ratio: 1/1;
+    overflow: hidden;
+    width: 30px;
+    place-items: center;
+    display: grid;
+}
+.text-icon:hover{
+    background: rgb(235, 235, 235);
+}
 .image-button{
     border: none;
     background: transparent;
